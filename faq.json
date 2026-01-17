@@ -1,0 +1,4002 @@
+[
+  {
+    "question": "शनिबार अस्पताल खुल्छ?",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ?",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो?",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने?",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ?",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय?",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु।",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ?",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ?",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ?",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ?",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ?",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ?",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ?",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ?",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु।",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ?",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने?",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने?",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु।",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ?",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ?",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु?",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो?",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (49)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (50)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (51)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (52)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (53)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (54)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (55)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (56)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (57)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (58)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (59)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (60)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (61)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (62)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (63)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (64)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (65)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (66)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (67)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (68)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (69)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (70)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (71)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (72)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (73)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (74)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (75)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (76)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (77)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (78)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (79)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (80)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (81)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (82)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (83)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (84)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (85)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (86)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (87)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (88)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (89)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (90)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (91)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (92)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (93)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (94)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (95)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (96)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (97)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (98)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (99)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (100)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (101)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (102)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (103)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (104)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (105)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (106)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (107)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (108)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (109)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (110)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (111)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (112)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (113)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (114)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (115)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (116)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (117)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (118)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (119)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (120)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (121)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (122)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (123)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (124)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (125)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (126)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (127)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (128)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (129)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (130)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (131)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (132)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (133)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (134)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (135)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (136)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (137)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (138)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (139)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (140)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (141)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (142)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (143)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (144)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (49) (145)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (50) (146)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (51) (147)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (52) (148)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (53) (149)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (54) (150)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (55) (151)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (56) (152)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (57) (153)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (58) (154)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (59) (155)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (60) (156)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (61) (157)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (62) (158)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (63) (159)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (64) (160)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (65) (161)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (66) (162)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (67) (163)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (68) (164)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (69) (165)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (70) (166)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (71) (167)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (72) (168)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (73) (169)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (74) (170)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (75) (171)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (76) (172)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (77) (173)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (78) (174)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (79) (175)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (80) (176)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (81) (177)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (82) (178)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (83) (179)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (84) (180)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (85) (181)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (86) (182)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (87) (183)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (88) (184)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (89) (185)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (90) (186)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (91) (187)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (92) (188)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (93) (189)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (94) (190)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (95) (191)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (96) (192)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (193)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (194)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (195)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (196)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (197)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (198)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (199)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (200)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (201)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (202)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (203)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (204)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (205)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (206)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (207)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (208)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (209)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (210)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (211)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (212)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (213)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (214)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (215)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (216)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (217)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (218)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (219)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (220)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (221)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (222)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (223)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (224)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (225)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (226)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (227)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (228)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (229)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (230)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (231)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (232)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (233)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (234)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (235)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (236)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (237)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (238)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (239)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (240)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (49) (241)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (50) (242)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (51) (243)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (52) (244)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (53) (245)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (54) (246)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (55) (247)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (56) (248)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (57) (249)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (58) (250)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (59) (251)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (60) (252)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (61) (253)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (62) (254)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (63) (255)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (64) (256)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (65) (257)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (66) (258)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (67) (259)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (68) (260)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (69) (261)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (70) (262)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (71) (263)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (72) (264)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (73) (265)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (74) (266)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (75) (267)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (76) (268)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (77) (269)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (78) (270)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (79) (271)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (80) (272)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (81) (273)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (82) (274)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (83) (275)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (84) (276)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (85) (277)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (86) (278)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (87) (279)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (88) (280)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (89) (281)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (90) (282)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (91) (283)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (92) (284)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (93) (285)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (94) (286)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (95) (287)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (96) (288)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (97) (289)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (98) (290)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (99) (291)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (100) (292)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (101) (293)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (102) (294)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (103) (295)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (104) (296)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (105) (297)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (106) (298)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (107) (299)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (108) (300)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (109) (301)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (110) (302)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (111) (303)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (112) (304)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (113) (305)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (114) (306)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (115) (307)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (116) (308)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (117) (309)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (118) (310)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (119) (311)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (120) (312)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (121) (313)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (122) (314)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (123) (315)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (124) (316)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (125) (317)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (126) (318)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (127) (319)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (128) (320)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (129) (321)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (130) (322)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (131) (323)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (132) (324)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (133) (325)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (134) (326)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (135) (327)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (136) (328)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (137) (329)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (138) (330)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (139) (331)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (140) (332)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (141) (333)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (142) (334)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (143) (335)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (144) (336)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (49) (145) (337)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (50) (146) (338)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (51) (147) (339)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (52) (148) (340)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (53) (149) (341)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (54) (150) (342)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (55) (151) (343)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (56) (152) (344)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (57) (153) (345)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (58) (154) (346)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (59) (155) (347)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (60) (156) (348)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (61) (157) (349)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (62) (158) (350)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (63) (159) (351)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (64) (160) (352)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (65) (161) (353)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (66) (162) (354)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (67) (163) (355)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (68) (164) (356)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (69) (165) (357)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (70) (166) (358)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (71) (167) (359)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (72) (168) (360)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (73) (169) (361)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (74) (170) (362)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (75) (171) (363)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (76) (172) (364)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (77) (173) (365)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (78) (174) (366)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (79) (175) (367)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (80) (176) (368)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (81) (177) (369)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (82) (178) (370)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (83) (179) (371)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (84) (180) (372)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (85) (181) (373)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (86) (182) (374)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (87) (183) (375)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (88) (184) (376)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (89) (185) (377)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (90) (186) (378)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (91) (187) (379)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (92) (188) (380)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (93) (189) (381)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (94) (190) (382)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (95) (191) (383)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (96) (192) (384)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (385)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (386)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (387)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (388)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (389)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (390)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (391)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (392)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (393)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (394)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (395)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (396)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (397)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (398)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (399)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (400)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (401)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (402)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (403)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (404)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (405)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (406)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (407)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (408)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (409)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (410)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (411)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (412)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (413)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (414)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (415)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (416)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (417)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (418)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (419)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (420)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (421)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (422)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (423)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (424)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (425)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (426)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (427)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (428)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (429)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (430)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (431)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (432)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (49) (433)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (50) (434)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (51) (435)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (52) (436)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (53) (437)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (54) (438)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (55) (439)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (56) (440)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (57) (441)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (58) (442)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (59) (443)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (60) (444)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (61) (445)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (62) (446)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (63) (447)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (64) (448)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (65) (449)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (66) (450)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (67) (451)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (68) (452)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (69) (453)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (70) (454)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (71) (455)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (72) (456)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (73) (457)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (74) (458)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (75) (459)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (76) (460)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (77) (461)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (78) (462)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (79) (463)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (80) (464)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (81) (465)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (82) (466)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (83) (467)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (84) (468)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (85) (469)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (86) (470)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (87) (471)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (88) (472)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (89) (473)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (90) (474)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (91) (475)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (92) (476)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (93) (477)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (94) (478)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (95) (479)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (96) (480)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (97) (481)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (98) (482)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (99) (483)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (100) (484)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (101) (485)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (102) (486)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (103) (487)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (104) (488)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (105) (489)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (106) (490)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (107) (491)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (108) (492)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (109) (493)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (110) (494)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (111) (495)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (112) (496)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (113) (497)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (114) (498)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (115) (499)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (116) (500)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (117) (501)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (118) (502)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (119) (503)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (120) (504)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (121) (505)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (122) (506)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (123) (507)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (124) (508)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (125) (509)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (126) (510)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (127) (511)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (128) (512)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (129) (513)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (130) (514)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (131) (515)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (132) (516)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (133) (517)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (134) (518)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (135) (519)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (136) (520)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (137) (521)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (138) (522)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (139) (523)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (140) (524)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (141) (525)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (142) (526)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (143) (527)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (144) (528)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (49) (145) (529)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (50) (146) (530)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (51) (147) (531)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (52) (148) (532)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (53) (149) (533)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (54) (150) (534)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (55) (151) (535)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (56) (152) (536)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (57) (153) (537)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (58) (154) (538)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (59) (155) (539)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (60) (156) (540)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (61) (157) (541)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (62) (158) (542)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (63) (159) (543)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (64) (160) (544)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (65) (161) (545)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (66) (162) (546)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (67) (163) (547)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (68) (164) (548)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (69) (165) (549)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (70) (166) (550)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (71) (167) (551)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (72) (168) (552)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (73) (169) (553)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (74) (170) (554)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (75) (171) (555)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (76) (172) (556)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (77) (173) (557)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (78) (174) (558)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (79) (175) (559)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (80) (176) (560)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (81) (177) (561)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (82) (178) (562)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (83) (179) (563)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (84) (180) (564)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (85) (181) (565)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (86) (182) (566)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (87) (183) (567)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (88) (184) (568)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (89) (185) (569)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (90) (186) (570)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (91) (187) (571)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (92) (188) (572)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (93) (189) (573)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (94) (190) (574)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (95) (191) (575)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (96) (192) (576)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (193) (577)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (194) (578)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (195) (579)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (196) (580)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (197) (581)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (198) (582)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (199) (583)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (200) (584)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (201) (585)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (202) (586)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (203) (587)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (204) (588)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (205) (589)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (206) (590)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (207) (591)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (208) (592)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (209) (593)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (210) (594)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (211) (595)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (212) (596)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (213) (597)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (214) (598)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (215) (599)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (216) (600)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (217) (601)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (218) (602)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (219) (603)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (220) (604)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (221) (605)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (222) (606)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (223) (607)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (224) (608)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (225) (609)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (226) (610)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (227) (611)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (228) (612)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (229) (613)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (230) (614)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (231) (615)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (232) (616)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (233) (617)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (234) (618)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (235) (619)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (236) (620)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (237) (621)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (238) (622)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (239) (623)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (240) (624)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (49) (241) (625)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (50) (242) (626)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (51) (243) (627)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (52) (244) (628)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (53) (245) (629)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (54) (246) (630)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (55) (247) (631)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (56) (248) (632)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (57) (249) (633)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (58) (250) (634)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (59) (251) (635)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (60) (252) (636)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (61) (253) (637)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (62) (254) (638)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (63) (255) (639)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (64) (256) (640)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (65) (257) (641)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (66) (258) (642)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (67) (259) (643)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (68) (260) (644)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (69) (261) (645)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (70) (262) (646)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (71) (263) (647)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (72) (264) (648)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (73) (265) (649)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (74) (266) (650)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (75) (267) (651)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (76) (268) (652)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (77) (269) (653)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (78) (270) (654)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (79) (271) (655)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (80) (272) (656)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (81) (273) (657)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (82) (274) (658)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (83) (275) (659)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (84) (276) (660)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (85) (277) (661)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (86) (278) (662)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (87) (279) (663)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (88) (280) (664)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (89) (281) (665)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (90) (282) (666)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (91) (283) (667)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (92) (284) (668)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (93) (285) (669)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (94) (286) (670)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (95) (287) (671)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (96) (288) (672)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (97) (289) (673)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (98) (290) (674)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (99) (291) (675)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (100) (292) (676)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (101) (293) (677)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (102) (294) (678)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (103) (295) (679)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (104) (296) (680)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (105) (297) (681)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (106) (298) (682)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (107) (299) (683)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (108) (300) (684)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (109) (301) (685)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (110) (302) (686)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (111) (303) (687)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (112) (304) (688)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (113) (305) (689)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (114) (306) (690)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (115) (307) (691)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (116) (308) (692)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (117) (309) (693)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (118) (310) (694)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (119) (311) (695)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (120) (312) (696)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (121) (313) (697)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (122) (314) (698)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (123) (315) (699)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (124) (316) (700)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (125) (317) (701)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (126) (318) (702)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (127) (319) (703)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (128) (320) (704)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (129) (321) (705)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (130) (322) (706)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (131) (323) (707)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (132) (324) (708)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (133) (325) (709)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (134) (326) (710)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (135) (327) (711)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (136) (328) (712)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (137) (329) (713)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (138) (330) (714)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (139) (331) (715)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (140) (332) (716)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (141) (333) (717)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (142) (334) (718)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (143) (335) (719)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (144) (336) (720)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (49) (145) (337) (721)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (50) (146) (338) (722)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (51) (147) (339) (723)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (52) (148) (340) (724)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (53) (149) (341) (725)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (54) (150) (342) (726)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (55) (151) (343) (727)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (56) (152) (344) (728)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (57) (153) (345) (729)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (58) (154) (346) (730)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (59) (155) (347) (731)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (60) (156) (348) (732)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (61) (157) (349) (733)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (62) (158) (350) (734)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (63) (159) (351) (735)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (64) (160) (352) (736)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (65) (161) (353) (737)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (66) (162) (354) (738)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (67) (163) (355) (739)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (68) (164) (356) (740)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (69) (165) (357) (741)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (70) (166) (358) (742)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (71) (167) (359) (743)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (72) (168) (360) (744)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (73) (169) (361) (745)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (74) (170) (362) (746)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (75) (171) (363) (747)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (76) (172) (364) (748)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (77) (173) (365) (749)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (78) (174) (366) (750)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (79) (175) (367) (751)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (80) (176) (368) (752)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (81) (177) (369) (753)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (82) (178) (370) (754)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (83) (179) (371) (755)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (84) (180) (372) (756)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (85) (181) (373) (757)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (86) (182) (374) (758)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (87) (183) (375) (759)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (88) (184) (376) (760)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (89) (185) (377) (761)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (90) (186) (378) (762)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (91) (187) (379) (763)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (92) (188) (380) (764)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (93) (189) (381) (765)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (94) (190) (382) (766)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (95) (191) (383) (767)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (96) (192) (384) (768)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (769)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (770)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (771)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (772)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (773)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (774)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (775)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (776)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (777)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (778)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (779)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (780)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (781)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (782)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (783)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (784)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (785)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (786)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (787)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (788)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (789)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (790)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (791)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (792)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (793)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (794)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (795)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (796)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (797)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (798)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (799)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (800)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (801)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (802)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (803)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (804)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (805)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (806)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (807)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (808)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (809)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (810)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (811)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (812)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (813)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (814)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (815)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (816)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (49) (817)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (50) (818)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (51) (819)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (52) (820)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (53) (821)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (54) (822)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (55) (823)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (56) (824)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (57) (825)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (58) (826)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (59) (827)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (60) (828)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (61) (829)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (62) (830)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (63) (831)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (64) (832)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (65) (833)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (66) (834)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (67) (835)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (68) (836)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (69) (837)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (70) (838)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (71) (839)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (72) (840)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (73) (841)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (74) (842)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (75) (843)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (76) (844)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (77) (845)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (78) (846)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (79) (847)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (80) (848)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (81) (849)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (82) (850)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (83) (851)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (84) (852)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (85) (853)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (86) (854)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (87) (855)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (88) (856)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (89) (857)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (90) (858)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (91) (859)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (92) (860)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (93) (861)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (94) (862)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (95) (863)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (96) (864)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (97) (865)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (98) (866)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (99) (867)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (100) (868)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (101) (869)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (102) (870)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (103) (871)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (104) (872)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (105) (873)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (106) (874)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (107) (875)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (108) (876)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (109) (877)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (110) (878)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (111) (879)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (112) (880)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (113) (881)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (114) (882)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (115) (883)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (116) (884)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (117) (885)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (118) (886)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (119) (887)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (120) (888)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (121) (889)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (122) (890)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (123) (891)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (124) (892)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (125) (893)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (126) (894)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (127) (895)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (128) (896)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (129) (897)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (130) (898)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (131) (899)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (132) (900)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (133) (901)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (134) (902)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (135) (903)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (136) (904)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (137) (905)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (138) (906)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (139) (907)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (140) (908)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (141) (909)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (142) (910)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (143) (911)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (144) (912)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (49) (145) (913)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (50) (146) (914)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (51) (147) (915)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (52) (148) (916)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (53) (149) (917)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (54) (150) (918)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (55) (151) (919)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (56) (152) (920)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (57) (153) (921)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (58) (154) (922)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (59) (155) (923)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (60) (156) (924)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (61) (157) (925)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (62) (158) (926)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (63) (159) (927)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (64) (160) (928)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (65) (161) (929)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (66) (162) (930)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (67) (163) (931)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (68) (164) (932)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (69) (165) (933)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (70) (166) (934)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (71) (167) (935)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (72) (168) (936)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (73) (169) (937)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (74) (170) (938)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (75) (171) (939)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (76) (172) (940)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (77) (173) (941)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (78) (174) (942)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (79) (175) (943)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (80) (176) (944)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (81) (177) (945)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (82) (178) (946)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (83) (179) (947)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (84) (180) (948)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (85) (181) (949)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (86) (182) (950)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (87) (183) (951)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (88) (184) (952)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (41) (89) (185) (953)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (42) (90) (186) (954)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (43) (91) (187) (955)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (44) (92) (188) (956)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (45) (93) (189) (957)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (46) (94) (190) (958)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (47) (95) (191) (959)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (48) (96) (192) (960)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (193) (961)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (194) (962)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (195) (963)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (196) (964)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (197) (965)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (198) (966)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (199) (967)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (200) (968)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (201) (969)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (202) (970)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (203) (971)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (204) (972)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (205) (973)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (206) (974)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (207) (975)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (208) (976)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति वटा appointment लिन मिल्छ? (209) (977)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment book गर्ने? (210) (978)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "कसरी appointment फेरि मिलाउने? (211) (979)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "म appointment cancel गर्न चाहन्छु। (212) (980)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "online appointment लिन सकिन्छ? (213) (981)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "appointment reschedule गर्न के गर्नु पर्छ? (214) (982)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  },
+  {
+    "question": "के म online appointment लिन सक्छु? (215) (983)",
+    "answer": "हो, online appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पतालको समय के हो? (216) (984)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "शनिबार अस्पताल खुल्छ? (25) (217) (985)",
+    "answer": "शनिबार अस्पताल केही घण्टा मात्र खुला हुन्छ।"
+  },
+  {
+    "question": "के appointment बिना पनि अस्पताल जान सकिन्छ? (26) (218) (986)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "अस्पताल खोल्ने समय के हो? (27) (219) (987)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "कसरी appointment cancel गर्ने? (28) (220) (988)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "एकै दिनमा कति appointment लिन सकिन्छ? (29) (221) (989)",
+    "answer": "एकै दिनमा एउटा मात्र appointment लिन सकिन्छ।"
+  },
+  {
+    "question": "अस्पतालको समय? (30) (222) (990)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "म appointment book गर्न चाहन्छु। (31) (223) (991)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "report कहिले पाइन्छ? (32) (224) (992)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा कहिले उपलब्ध हुन्छ? (33) (225) (993)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "अस्पताल कति बजे खुल्छ? (34) (226) (994)",
+    "answer": "अस्पताल बिहानदेखि बेलुका खुला हुन्छ।"
+  },
+  {
+    "question": "emergency सेवा उपलब्ध छ? (35) (227) (995)",
+    "answer": "हो, emergency सेवा २४ घण्टा उपलब्ध छ।"
+  },
+  {
+    "question": "appointment बिना अस्पताल जान मिल्छ? (36) (228) (996)",
+    "answer": "appointment बिना पनि अस्पताल जान सकिन्छ।"
+  },
+  {
+    "question": "book appointment गर्न के गर्नु पर्छ? (37) (229) (997)",
+    "answer": "ठिक छ, तपाईंको appointment सेट गर्न सकिन्छ।"
+  },
+  {
+    "question": "मेरो report कहिले तयार हुन्छ? (38) (230) (998)",
+    "answer": "report सामान्यतया तोकिएको समयमा उपलब्ध हुन्छ।"
+  },
+  {
+    "question": "appointment रद्द गर्न के गर्नु पर्छ? (39) (231) (999)",
+    "answer": "ठिक छ, तपाईंको appointment cancel गर्न सकिन्छ।"
+  },
+  {
+    "question": "म appointment reschedule गर्न चाहन्छु। (40) (232) (1000)",
+    "answer": "ठिक छ, तपाईंको appointment फेरि मिलाउन सकिन्छ।"
+  }
+]
